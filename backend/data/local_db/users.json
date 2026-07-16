@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "msb62bndj",
+    "createdAt": "2026-07-16T06:19:28.687Z",
+    "updatedAt": "2026-07-16T06:19:28.687Z",
+    "name": "Choco Admin",
+    "email": "admin@chocoheaven.com",
+    "password": "$2a$10$gPyjVSkbR909198UOp1e.uu0jGtL8Yc3JYllocD75NgAqvJw8So32",
+    "isAdmin": true
+  },
+  {
+    "_id": "lejiuahpt",
+    "createdAt": "2026-07-16T06:19:28.688Z",
+    "updatedAt": "2026-07-16T06:19:28.688Z",
+    "name": "Chocolate Lover",
+    "email": "user@chocoheaven.com",
+    "password": "$2a$10$gPyjVSkbR909198UOp1e.uc8B1qbNkQX.HxjrIlsoR7UE5gB0LKVi",
+    "isAdmin": false
+  }
+]
