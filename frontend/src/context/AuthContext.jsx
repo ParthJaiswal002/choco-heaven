@@ -14,8 +14,7 @@ export const AuthProvider = ({ children }) => {
     return localStorage.getItem('token') || '';
   });
 
-  const API_URL = 'http://localhost:5000';
-
+const API_URL = 'https://choco-heaven.onrender.com';
   useEffect(() => {
     if (token) {
       localStorage.setItem('token', token);
